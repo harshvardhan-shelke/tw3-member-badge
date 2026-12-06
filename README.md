@@ -1,6 +1,6 @@
 # TW3 Member Badge
 
-[![CI](https://github.com/OWNER/REPO/actions/workflows/ci.yml/badge.svg)](https://github.com/OWNER/REPO/actions/workflows/ci.yml)
+[![CI](https://github.com/batmanplays69/tw3-member-badge/actions/workflows/ci.yml/badge.svg)](https://github.com/batmanplays69/tw3-member-badge/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 ![Solidity 0.8.24](https://img.shields.io/badge/solidity-0.8.24-363636)
 ![Base Sepolia](https://img.shields.io/badge/network-Base%20Sepolia-0052ff)
