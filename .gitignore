@@ -1,0 +1,33 @@
+# dependencies
+node_modules
+
+# secrets: never commit these
+.env
+.env.*
+!.env.example
+web/.env.local
+web/.env*.local
+
+# build output
+cache
+artifacts
+typechain-types
+coverage
+coverage.json
+.coverage_artifacts
+.coverage_cache
+.coverage_contracts
+web/.next
+web/out
+*.tsbuildinfo
+
+# generated locally
+verify
+
+# local-only scratch config
+hardhat.local.config.js
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode

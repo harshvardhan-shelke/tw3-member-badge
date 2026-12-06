@@ -1,0 +1,8 @@
+{
+  "name": "TW3 Member",
+  "description": "Official member of TW3 (Turismo Web3).",
+  "image": "ipfs://bafybeie56hjvlvrgkveitzxljlqol7z73eshrsbt2sn7pypr4tvp4ns6bm",
+  "attributes": [
+    { "trait_type": "Community", "value": "TW3" }
+  ]
+}

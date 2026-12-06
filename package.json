@@ -1,0 +1,33 @@
+{
+  "name": "tw3-badges",
+  "version": "1.0.0",
+  "description": "Soulbound TW3 membership badge (ERC-721) with EIP-712 claim vouchers and a Next.js claim app, on Base.",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "coverage": "hardhat coverage",
+    "deploy:sepolia": "hardhat run scripts/deploy.js --network baseSepolia",
+    "verify:bundle": "node scripts/verify-bundle.js",
+    "web:dev": "npm --prefix web run dev",
+    "web:build": "npm --prefix web run build"
+  },
+  "keywords": [
+    "solidity",
+    "erc721",
+    "soulbound",
+    "eip-712",
+    "base",
+    "hardhat",
+    "nextjs",
+    "wagmi"
+  ],
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@openzeppelin/contracts": "^5.6.1",
+    "dotenv": "^18.0.9",
+    "hardhat": "^2.29.1",
+    "solc": "^0.8.24"
+  }
+}
