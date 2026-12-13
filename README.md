@@ -16,7 +16,7 @@ It ships as a complete small dApp: the Solidity contract, a Hardhat test suite, 
 |---|---|
 | **Network** | Base Sepolia (testnet) |
 | **Contract** | `CONTRACT_ADDRESS` ([Basescan](https://sepolia.basescan.org/address/CONTRACT_ADDRESS)) |
-| **Live app** | `https://YOUR-APP.vercel.app` |
+| **Live app** | `IN PROCESS` |
 
 <p align="center"><img src="docs/claim-page.png" width="640" alt="The TW3 claim app"></p>
 
